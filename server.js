@@ -13,7 +13,10 @@ const app = express();
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://civic-connect-frontend-henna.vercel.app/"
+    ],
     credentials: true,
   })
 );
